@@ -29,5 +29,7 @@ Create a `Book` model with the following fields:
 8. Test all CRUD operations in the browser.
 
 **Expected Result:**
-
+### DATE:26/11/2026
+### NAME: JAGADEESH C
+### REG NO: 26019137
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
