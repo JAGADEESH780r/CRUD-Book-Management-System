@@ -1,3 +1,6 @@
+### NAME: JAGADEESH C
+### DATE: 26/11/2026
+### REG NO: 26019137
 # CRUD-Book-Management-System
 # Exercise: Django MVT – CRUD Operations
 
