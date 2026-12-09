@@ -1,6 +1,8 @@
 # CRUD-Book-Management-System
 # Exercise: Django MVT – CRUD Operations
-
+## Name: jagadeesh c
+## Ref no:  26019137
+## Date:15/10/2026
 **Title:** Book Management System
 
 **Aim:** To develop a simple Book Management System using Django MVT architecture and perform CRUD operations using Django ORM.
@@ -27,7 +29,77 @@ Create a `Book` model with the following fields:
 6. Implement the Delete operation to remove a book record.
 7. Configure URL routing and create the required HTML templates.
 8. Test all CRUD operations in the browser.
+**Program**
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Management</title>
+</head>
+<body>
+
+    <h1>Book Management System</h1>
+
+    <a href="{% url 'add_book' %}">Add Book</a>
+
+    <br><br>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Price</th>
+            <th>Actions</th>
+        </tr>
+
+        {% for book in books %}
+        <tr>
+            <td>{{ book.title }}</td>
+            <td>{{ book.author }}</td>
+            <td>{{ book.price }}</td>
+            <td>
+                <a href="{% url 'update_book' book.id %}">
+                    Update
+                </a>
+
+                <form method="POST"
+                      action="{% url 'delete_book' book.id %}">
+                    {% csrf_token %}
+                    <button type="submit">Delete</button>
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Form</title>
+</head>
+<body>
+
+    <h1>Book Details</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Save</button>
+    </form>
+
+    <br>
+
+    <a href="{% url 'book_list' %}">Back</a>
+
+</body>
+</html>
+**Output**
 
 **Expected Result:**
+<img width="1920" height="1020" alt="Screenshot 2026-12-09 161602" src="https://github.com/user-attachments/assets/e6e56950-5c2d-4e57-a4bc-ed70ffcda120" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-09 161126" src="https://github.com/user-attachments/assets/77976c90-f522-4ee0-b645-bb9b6b5bdebc" />
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
