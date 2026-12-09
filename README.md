@@ -29,7 +29,9 @@ Create a `Book` model with the following fields:
 6. Implement the Delete operation to remove a book record.
 7. Configure URL routing and create the required HTML templates.
 8. Test all CRUD operations in the browser.
+   
 **Program**
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -96,10 +98,11 @@ Create a `Book` model with the following fields:
 
 </body>
 </html>
-**Output**
 
-**Expected Result:**
+**Output**
 <img width="1920" height="1020" alt="Screenshot 2026-12-09 161602" src="https://github.com/user-attachments/assets/e6e56950-5c2d-4e57-a4bc-ed70ffcda120" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-09 161126" src="https://github.com/user-attachments/assets/77976c90-f522-4ee0-b645-bb9b6b5bdebc" />
+
+**Expected Result:**
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
